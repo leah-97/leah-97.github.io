@@ -1,0 +1,53 @@
+#app {
+  height: 100vh;
+}
+html,
+body {
+  position: relative;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.swiper {
+  width: 100%;
+  height: 30vh;
+}
+
+.swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  cursor: pointer;
+}
+.swiper-button-prev,
+.swiper-button-next {
+  display: none;
+}
+.swiper-pagination-bullet {
+  background-color: #c9a84c;
+}
+@media (min-width: 600px) and (max-width: 1199px) {
+  .swiper {
+    width: 100%;
+    height: 30vh;
+  }
+  .swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: pointer;
+  }
+}
+@media (max-width: 600px) {
+  .swiper {
+    width: 100%;
+    height: 20vh;
+  }
+  .swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    cursor: pointer;
+  }
+}
