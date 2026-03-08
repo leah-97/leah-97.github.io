@@ -7,7 +7,6 @@ const Electric = ({ data, Card }) => {
   console.log(filterItems2);
   return (
     <div className="electricItem">
-      {/* <img src={`${process.env.PUBLIC_URL}/img/ele1.jpg`}></img> */}
       <h3>Electric</h3>
       <ul>
         {filterItems2.map((item) => {

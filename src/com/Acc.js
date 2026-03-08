@@ -4,7 +4,6 @@ const Acc = ({ data, Card }) => {
   let filterItems = data.filter((acc) => {
     return acc.list === "a";
   });
-  // console.log(filterItems);//
   return (
     <div className="accItem">
       <h3>Acc</h3>

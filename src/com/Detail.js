@@ -16,12 +16,10 @@ const Detail = ({ data }) => {
   let step1 = product.price2.replace("원", "");
   let step2 = step1.replace(",", "");
   let step3 = parseInt(step2);
-  // console.log(step3);
 
   //총가격
 
   let total = step3 * qty;
-  // console.log(total);
   let totalPrice = `${total.toLocaleString()}원`;
 
   return (
@@ -43,7 +41,6 @@ const Detail = ({ data }) => {
             aria-label="Default select example"
             onChange={(e) => {
               setOption(e.target.value);
-              // console.log(option);
             }}
           >
             <option>상품을 선택하세요</option>
